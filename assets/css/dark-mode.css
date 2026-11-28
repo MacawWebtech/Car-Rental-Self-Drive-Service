@@ -1,0 +1,7 @@
+/* Theme tokens remain derived from the Atlantic Drive three-color identity. */
+body[data-theme="dark"] .vehicle-card,body[data-theme="dark"] .plan-card,body[data-theme="dark"] .form-card,body[data-theme="dark"] .filter-panel{background:rgba(244,239,230,.045)}
+body[data-theme="dark"] .vehicle-visual{background:rgba(244,239,230,.06)}
+body[data-theme="dark"] .booking-dock{box-shadow:0 20px 60px rgba(10,10,10,.28)}
+body[data-theme="dark"] .map-placeholder{background:linear-gradient(135deg,rgba(244,239,230,.04),rgba(240,100,73,.08))}
+body[data-theme="dark"] .quote-card,body[data-theme="dark"] .blog-card{background:rgba(244,239,230,.045)}
+body[data-theme="dark"] .nav-control{border-color:rgba(244,239,230,.3)}

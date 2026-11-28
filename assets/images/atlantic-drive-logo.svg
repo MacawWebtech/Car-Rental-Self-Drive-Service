@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 64" role="img" aria-labelledby="title desc">
+<title id="title">Atlantic Drive</title><desc id="desc">Atlantic Drive brand mark and wordmark</desc>
+<g transform="translate(4 5)"><path fill="#F06449" d="M5 49 27 5c1.5-3 4.5-3 6 0l22 44H43L30 23 17 49H5Z"/><path d="M18 41h24M21 51h21" fill="none" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round"/></g>
+<text x="78" y="43" fill="#F4EFE6" font-family="'Cormorant Garamond',Georgia,serif" font-size="34" font-weight="600">Atlantic <tspan fill="#F06449">Drive</tspan></text>
+</svg>
